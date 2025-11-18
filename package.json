@@ -1,0 +1,23 @@
+{
+  "name": "tool_send_sms",
+  "version": "1.0.0",
+  "description": "Cron job tool with Express and configurable schedule",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "mariadb": "^3.4.5",
+    "node-cron": "^3.0.3",
+    "smpp": "^0.6.0-rc.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "author": "",
+  "license": "ISC"
+}

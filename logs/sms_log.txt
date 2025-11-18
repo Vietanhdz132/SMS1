@@ -1,0 +1,15 @@
+2025-11-18T06:21:31.939Z: Connected to SMSC
+2025-11-18T06:21:31.942Z: Bind failed with status: 13
+2025-11-18T06:21:33.950Z: Force closing SMSC connection
+2025-11-18T06:21:36.956Z: Disconnect timeout, force closing
+2025-11-18T06:21:41.946Z: Bind timeout after 10000ms
+2025-11-18T06:29:03.885Z: Connected to SMSC
+2025-11-18T06:29:03.888Z: Bind failed with status: 13
+2025-11-18T06:29:05.894Z: Force closing SMSC connection
+2025-11-18T06:29:08.898Z: Disconnect timeout, force closing
+2025-11-18T06:29:13.892Z: Bind timeout after 10000ms
+2025-11-18T06:30:06.972Z: Connected to SMSC
+2025-11-18T06:30:06.974Z: Bind failed with status: 13
+2025-11-18T06:30:08.975Z: Force closing SMSC connection
+2025-11-18T06:30:11.985Z: Disconnect timeout, force closing
+2025-11-18T06:30:16.972Z: Bind timeout after 10000ms
